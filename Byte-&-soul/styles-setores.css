@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron", sans-serif;
+
+}
+
+
+
+.orbitron- {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+body {
+    background: #4d4242;
+
+    height: 100vh;
+}
+
+.neon-btn {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 250px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn:hover {
+    background: #8a00c4;
+    color: #000000;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 15px #8a00c4,
+            0 0 20px #8a00c4,
+            0 0 40px #8a00c4;
+    }
+
+    50% {
+        box-shadow: 0 0 20px #8a00c4,
+            0 0 40px #8a00c4,
+            0 0 80px #8a00c4;
+    }
+
+    100% {
+        box-shadow: 0 0 15px#8a00c4,
+            0 0 20px#8a00c4,
+            0 0 40px#8a00c4;
+    }
+}
+
+.neon-btn1 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 400px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn1:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn2 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 550px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn2:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn3 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 720px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn3:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn4 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 920px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn4:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn5 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 1070px;
+    top: 50px;
+
+}
+
+.neon-btn5:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+img {
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    width: 300px;
+
+}
+
+.r1 {
+    position: absolute;
+    top: 200px;
+    left: 500px;
+    width: 300px;
+
+}
+
+.r2 {
+    position: absolute;
+    top: 200px;
+    left: 900px;
+    width: 310px;
+
+}
+
+.r3 {
+    position: absolute;
+    top: 600px;
+    left: 100px;
+    width: 315px;
+
+}
+
+.r4 {
+    position: absolute;
+    top: 600px;
+    left: 500px;
+    width: 300px;
+
+}
+
+.r5 {
+    position: absolute;
+    top: 600px;
+    left: 900px;
+    width: 315px;
+
+}
+
+p {
+    position: absolute;
+    top: 216px;
+    left: 150px;
+    width: 300px;
+}
+
+.p1 {
+    position: absolute;
+    top: 290px;
+    left: 150px;
+    width: 300px;
+}
+
+.p2 {
+    position: absolute;
+    top: 216px;
+    left: 525px;
+    width: 300px;
+
+}
+
+.p3 {
+    position: absolute;
+    top: 290px;
+    left: 525px;
+    width: 300px;
+
+}
+
+.p4 {
+    position: absolute;
+    top: 214px;
+    left: 915px;
+    width: 300px;
+
+}
+
+.p5 {
+    position: absolute;
+    top: 290px;
+    left: 915px;
+    width: 300px;
+
+}
+
+.p6 {
+    position: absolute;
+    top: 614px;
+    left: 114px;
+    width: 300px;
+
+}
+
+.p7 {
+    position: absolute;
+    top: 610px;
+    left: 515px;
+    width: 300px;
+
+}
+
+.p8 {
+    position: absolute;
+    top: 614px;
+    left: 915px;
+    width: 300px;
+
+}
+
+.p9 {
+    position: absolute;
+    top: 700px;
+    left: 114px;
+    width: 300px;
+
+}
+
+.p10 {
+    position: absolute;
+    top: 700px;
+    left: 515px;
+    width: 300px;
+
+}
+
+.p11 {
+    position: absolute;
+    top: 700px;
+    left: 915px;
+    width: 300px;
+
+}
+.logo{
+    position: absolute;
+    width: 150px;
+    left: 0;
+    top: 0;
+}

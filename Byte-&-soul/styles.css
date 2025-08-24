@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron", sans-serif;
+
+}
+
+
+
+.orbitron- {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+body {
+    background: #4d4242;
+
+    height: 100vh;
+}
+
+.neon-btn {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 250px;
+    top: 50px;
+
+
+
+
+}
+
+.neon-btn:hover {
+    background: #8a00c4;
+    color: #000000;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 15px #8a00c4,
+            0 0 20px #8a00c4,
+            0 0 40px #8a00c4;
+    }
+
+    50% {
+        box-shadow: 0 0 20px #8a00c4,
+            0 0 40px #8a00c4,
+            0 0 80px #8a00c4;
+    }
+
+    100% {
+        box-shadow: 0 0 15px#8a00c4,
+            0 0 20px#8a00c4,
+            0 0 40px#8a00c4;
+    }
+}
+
+.neon-btn1 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 400px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn1:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn2 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 550px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn2:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn3 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 720px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn3:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn4 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 920px;
+    top: 50px;
+
+
+
+}
+
+.neon-btn4:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.neon-btn5 {
+    padding: 15px 30px;
+    font-size: 15px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid#8a00c4;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 #8a00c4;
+    animation: pulse 1.5s infinite;
+    transition: 0.3s;
+    position: absolute;
+    left: 1070px;
+    top: 50px;
+
+}
+
+.neon-btn5:hover {
+    background: #8a00c4;
+    color: #000;
+}
+
+.texto {
+    font-size: 40px;
+    position: absolute;
+    top: 170px;
+    color: #020e55;
+    margin-left: 30px;
+    border-color: #000000;
+    text-shadow: -1px -1px 0 rgb(0, 0, 0);
+
+}
+
+.texto {
+    font-family: "Orbitron";
+    overflow: hidden;
+    border-right: 2px solid orange;
+    white-space: nowrap;
+    width: 0;
+    animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.p1 {
+    position: absolute;
+    top: 300px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+
+.p2 {
+    position: absolute;
+    top: 420px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+
+span {
+
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+
+
+}
+
+.a0 {
+    text-decoration: none;
+
+    position: absolute;
+    top: 440px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+
+.a1 {
+    position: absolute;
+    top: 460px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+
+}
+
+.a2 {
+    position: absolute;
+    top: 480px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+
+.a3 {
+    position: absolute;
+    top: 500px;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+.logo{
+    position: absolute;
+    width: 150px;
+    left: 0;
+    top: 0;
+}
